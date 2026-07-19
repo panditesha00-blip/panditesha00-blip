@@ -1,30 +1,79 @@
-<!--
-**panditesha0<h1 align="center">Hi 👋, I'm Essa Kumari</h1>
-<h3 align="center">💻 Computer Science Student | 📊 Data Analytics Enthusiast | 🤖 Learning AI & Machine Learning</h3>
+<h1 align="center">Hi 👋, I'm Essa Kumari</h1>
+
+<h3 align="center">
+ 🎨 UI/UX Designer | 🤖 AI & ML Enthusiast | 💻 Computer Science Student
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Python+Developer;Data+Analytics+Learner;Future+AI+Engineer;Always+Learning+New+Things+🚀" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Python+Developer;Creative+Problem+Solver;UI%2FUX+Designer;Exploring+AI+%26+Machine+Learning;Building+Innovative+Projects+🚀"/>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science Student
-- 📊 Learning Data Analytics & Machine Learning
-- 🐍 Python Programmer
-- 🚀 Building real-world projects
-- 📍 India
+🎓 Computer Science Student at St Joseph's University  
+🎨 Interested in UI/UX Design & Creative Technology  
+🤖 Exploring Artificial Intelligence and Machine Learning  
+📊 Learning Data Analytics and Data Visualization  
+🚀 Building projects that combine creativity and technology  
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,javascript,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,javascript,git,github,vscode,figma"/>
 
 </p>
+
+### Programming
+- Python
+- Java
+- C / C++
+- HTML, CSS, JavaScript
+
+### Design & Tools
+- Figma
+- Canva
+- UI/UX Design
+- Git & GitHub
+
+### Currently Learning
+- Artificial Intelligence
+- Machine Learning
+- Data Analytics
+- Advanced Python
+
+---
+
+## 🏆 Certifications & Learning
+
+✨ UI/UX Design Certification  
+✨ AWS Academy Generative AI Foundation  
+✨ Research in Business Certification  
+✨ AI & Technology Workshops  
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Data Analytics Projects
+
+**CodeAlpha Data Analytics Internship**
+
+🔹 Data Visualization  
+🔹 Sales Prediction using Machine Learning  
+🔹 Unemployment Analysis  
+
+---
+
+### 💡 Creative Technology Projects
+
+🎯 UI/UX Design Projects  
+🎯 Web Development Projects  
+🎯 Python-based Applications  
 
 ---
 
@@ -50,26 +99,19 @@
 
 ---
 
-## 🚀 Featured Projects
-
-⭐ **CodeAlpha Data Analytics Internship**
-
-- 📊 Data Visualization
-- 📈 Sales Prediction
-- 📉 Unemployment Analysis
-
----
-
 ## 🌐 Connect With Me
 
-📧 Email: **panditesha00@gmail.com**
+📧 Email: panditesha00@gmail.com
 
-GitHub:
+🔗 LinkedIn:
+www.linkedin.com/in/essa-kumari-5b4a66373
+
+🔗 GitHub:
 https://github.com/panditesha00-blip
 
 ---
 
-## 👀 Visitor Count
+## 👀 Profile Visitors
 
 <p align="center">
 
@@ -81,17 +123,4 @@ https://github.com/panditesha00-blip
 
 ## ✨ Quote
 
-> *"Success comes from learning, practicing, and never giving up."* 🚀
-0-blip/panditesha00-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> "Turning ideas into code, creativity into designs, and learning into innovation." 🚀
